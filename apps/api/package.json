@@ -1,0 +1,43 @@
+{
+  "name": "@trainstack/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/app.ts",
+    "build": "tsc",
+    "start": "node dist/app.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio"
+  },
+  "dependencies": {
+    "@trainstack/db": "workspace:*",
+    "@trainstack/types": "workspace:*",
+    "fastify": "^5.1.0",
+    "@fastify/cors": "^10.0.0",
+    "@fastify/env": "^5.0.0",
+    "@fastify/helmet": "^13.0.0",
+    "@fastify/rate-limit": "^10.2.0",
+    "@fastify/sensible": "^6.0.0",
+    "@fastify/cookie": "^11.0.0",
+    "better-auth": "^1.4.0",
+    "drizzle-orm": "^0.44.0",
+    "@neondatabase/serverless": "^0.10.0",
+    "pg-boss": "^10.1.0",
+    "zod": "^3.25.0",
+    "nanoid": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "drizzle-kit": "^0.31.0",
+    "vitest": "^2.1.0",
+    "dotenv": "^16.4.0",
+    "pino-pretty": "^13.0.0",
+    "typescript": "^5.7.0"
+  }
+}

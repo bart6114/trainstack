@@ -1,0 +1,26 @@
+{
+  "name": "trainstack",
+  "private": true,
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel -r dev",
+    "dev:api": "pnpm --filter @trainstack/api dev",
+    "dev:app": "pnpm --filter @trainstack/app dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck",
+    "db:generate": "pnpm --filter @trainstack/db db:generate",
+    "db:migrate": "pnpm --filter @trainstack/db db:migrate",
+    "db:push": "pnpm --filter @trainstack/db db:push",
+    "db:studio": "pnpm --filter @trainstack/db db:studio",
+    "clean": "pnpm -r clean && rm -rf node_modules"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.27.0",
+    "typescript": "^5.7.0"
+  }
+}
